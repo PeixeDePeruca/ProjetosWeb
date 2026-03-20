@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atividade Flexbox :P</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&family=Saira:wght@700&display=swap"
+        rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+
+        /*fonte custom do titulo, eu ia colocar o texto dentro de um header mas dps de bugar um monte vou deixar o titulo flutuando msm*/
+        body {
+            font-family: 'Poppins', sans-serif;
+            min-height: 100vh;
+            display: flex;
+
+
+            background-image: url('https://www.politicaalagoana.com.br/wp-content/uploads/2024/07/e9680d99-53b6-410d-8c2b-0eb80670585b.jpeg');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+        }
+
+
+        .sidebar {
+            width: 200px;
+            background-color: rgba(165, 177, 172, 0.9);
+            padding: 40px 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 20px;
+            border-right: 2px solid rgba(186, 219, 204, 0.5);
+        }
+
+        .main-content {
+            flex: 1;
+            padding: 40px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            background-color: rgba(255, 255, 255, 0.7);
+            margin: 20px;
+            border-radius: 15px;
+        }
+
+        .Fonte1 {
+            font-family: "Saira", sans-serif;
+            font-size: 50px;
+            color: #4cb842;
+            margin-bottom: 30px;
+            text-shadow: 1px 1px 2px rgba(255, 255, 255, 0.8);
+        }
+
+
+
+        .container-caixas {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 15px;
+            width: 100%;
+            max-width: 800px;
+        }
+
+
+
+        .box {
+            width: 100px;
+            height: 100px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            font-weight: bold;
+            border-radius: 12px;
+            box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.2);
+            transition: transform 0.2s;
+        }
+
+        .box:hover {
+            transform: scale(1.05);
+        }
+
+
+        /*aqui ele muda a cor do css do C, D e E e tmb o 1 , 2 e 3*/
+        .cor1 {
+            background-color: #df2837;
+        }
+
+        .cor2 {
+            background-color: #fffb00c4;
+        }
+
+        .cor3 {
+            background-color: #48ef50;
+        }
+
+        .cor4 {
+            background-color: #6a11cb;
+        }
+
+        .cor5 {
+            background-color: #2575fc;
+        }
+
+        @media (max-width: 768px) {
+            body {
+                flex-direction: column;
+                background-attachment: scroll;
+            }
+
+            .sidebar {
+                width: 100%;
+                flex-direction: row;
+                justify-content: center;
+                min-height: auto;
+                padding: 20px;
+            }
+
+            .main-content {
+                margin: 10px;
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+
+
+    <nav class="sidebar">
+        <div class="box cor1">1</div>
+        <div class="box cor2">2</div>
+        <div class="box cor3">3</div>
+    </nav>
+
+
+
+    <main class="main-content">
+        <h1 class="Fonte1">Taxando desde 666 a.c</h1>
+
+        <div class="container-caixas">
+            <div class="box cor4">A</div>
+            <div class="box cor5">B</div>
+            <div class="box cor1">C</div>
+            <div class="box cor2">D</div>
+            <div class="box cor3">E</div>
+            <div class="box cor4">F</div>
+        </div>
+    </main>
+
+</body>
+
+</html>
